@@ -1,0 +1,26 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main()
+{
+    int h=0,t=0;
+    printf("Tossing a coin...\n");
+    srand(time(NULL));
+    for(int i=1;i<=3;i++)
+    {
+        int result = rand() % 2;
+        printf("Round %d: ",i);
+        if(result==0)
+        {
+            h++;
+            printf("Heads\n");
+        }
+        else
+        {
+            t++;
+            printf("Tails\n");
+        }
+    }
+    printf("Heads: %d, Tails: %d\n", h, t);
+}
