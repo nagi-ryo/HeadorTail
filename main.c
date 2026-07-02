@@ -4,6 +4,11 @@
 
 int main()
 {
+    char name[20];
+    printf("Who are you?\n");
+    scanf("%s",name);
+    printf("Hellow, %s\n",name);
+
     int h=0,t=0;
     printf("Tossing a coin...\n");
     srand(time(NULL));
