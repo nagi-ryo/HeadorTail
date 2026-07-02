@@ -30,11 +30,11 @@ int main()
     printf("Heads: %d, Tails: %d\n", h, t);
     if(h>t)
     {
-        printf("You won");
+        printf("%s won",name);
     }
     else
     {
-        printf("You lost");
+        printf("%s lost",name);
     }
     return 0;
 }
